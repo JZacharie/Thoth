@@ -1,0 +1,11 @@
+# BMAD templates, sprint docs, stories, ADR scaffolds
+.bmad-core/
+
+# LanceDB / repowise caches
+.repowise/
+**/*.pkl
+**/*.txn
+**/*.manifest
+**/*.lance
+
+
