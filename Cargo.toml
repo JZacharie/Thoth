@@ -47,7 +47,7 @@ winresource = "0.1"
 
 [target.'cfg(windows)'.dependencies]
 winreg = "0.56"
-windows-sys = { version = "0.61", features = [
+windows-sys = { version = "0.101", features = [
     "Win32_UI_WindowsAndMessaging",
     "Win32_Foundation",
     "Win32_UI_Controls",
