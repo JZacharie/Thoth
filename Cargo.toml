@@ -25,7 +25,7 @@ rfd = "0.18"
 directories = "6"
 libc = "0.2.189"
 keyring = { version = "4.2.0" }
-xcap = "0.9.8"
+xcap = "0.10.0"
 rumqttc = { version = "0.25", default-features = false, features = ["websocket", "use-rustls"] }
 base64 = "0.23"
 dotenvy = "0.15"
